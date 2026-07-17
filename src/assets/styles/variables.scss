@@ -1,0 +1,55 @@
+﻿// base color
+$blue: #0f766e;
+$light-blue: #14b8a6;
+$red: #d73a49;
+$pink: #e65d6e;
+$green: #15803d;
+$tiffany: #2dd4bf;
+$yellow: #d9901a;
+$panGreen: #15803d;
+
+// 默认菜单主题风格
+$base-menu-color: rgba(237, 255, 252, 0.76);
+$base-menu-color-active: #ffffff;
+$base-menu-background: #0d6b63;
+$base-logo-title-color: #ffffff;
+
+$base-menu-light-color: rgba(23, 55, 51, 0.78);
+$base-menu-light-background: #ffffff;
+$base-logo-light-title-color: #173733;
+
+$base-sub-menu-background: #0a5953;
+$base-sub-menu-hover: #0f7d73;
+
+// 自定义暗色菜单风格
+/**
+$base-menu-color:hsla(0,0%,100%,.65);
+$base-menu-color-active:#fff;
+$base-menu-background:#001529;
+$base-logo-title-color: #ffffff;
+
+$base-menu-light-color:rgba(0,0,0,.70);
+$base-menu-light-background:#ffffff;
+$base-logo-light-title-color: #001529;
+
+$base-sub-menu-background:#000c17;
+$base-sub-menu-hover:#001528;
+*/
+
+$base-sidebar-width: 247px;
+
+// the :export directive is the magic sauce for webpack
+// https://www.bluematador.com/blog/how-to-share-variables-between-js-and-sass
+:export {
+  menuColor: $base-menu-color;
+  menuLightColor: $base-menu-light-color;
+  menuColorActive: $base-menu-color-active;
+  menuBackground: $base-menu-background;
+  menuLightBackground: $base-menu-light-background;
+  subMenuBackground: $base-sub-menu-background;
+  subMenuHover: $base-sub-menu-hover;
+  sideBarWidth: $base-sidebar-width;
+  logoTitleColor: $base-logo-title-color;
+  logoLightTitleColor: $base-logo-light-title-color
+}
+
