@@ -91,6 +91,12 @@ export const constantRoutes = [
     path: '/system/:pathMatch(.*)*',
     component: Layout,
     hidden: true
+  },
+  {
+    // 动态菜单注册前承接监控模块直达地址。
+    path: '/monitor/:pathMatch(.*)*',
+    component: Layout,
+    hidden: true
   }
 ]
 
